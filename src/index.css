@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap');
+@import "tailwindcss";
+:root{font-family:'Plus Jakarta Sans',sans-serif;color:#2d2a32;background:#fffdf9;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0;min-width:320px;background:#fffdf9}button,input{font:inherit}button{cursor:pointer}
+.display{font-family:Quicksand,Nunito,sans-serif}.soft-shadow{box-shadow:0 12px 32px rgba(85,65,75,.07)}.glass{background:rgba(255,255,255,.8);backdrop-filter:blur(14px)}
+.dark body,.dark{background:#191820;color:#f4eff4}.dark .surface{background:#25232d!important;color:#f4eff4!important;border-color:#3b3745!important}.dark .muted{color:#b5aebe!important}.dark input{background:#25232d;color:#fff}
+::selection{background:#f9c6d0}
